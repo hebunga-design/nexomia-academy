@@ -57,6 +57,11 @@ const subscribersCount = (courseId) => (one("SELECT COUNT(DISTINCT user_id) AS n
 // Formation accélérée de 21 jours (débutants) : créée une seule fois au démarrage si aucune session n'existe,
 // puis le lien est envoyé aux abonnés actifs (dans la limite des places).
 function bootstrap() {
+  // Club du dimanche : pas de club le 29 novembre, premier club le dimanche 6 décembre.
+  if (!getSetting("live:club-6dec", false)) {
+    run("UPDATE live_sessions SET starts_on = '2026-12-06', notes = 'Premier club : dimanche 6 décembre à 19 h. ' || notes WHERE free = 1 AND starts_on = '2026-11-29'");
+    setSetting("live:club-6dec", true);
+  }
   if (getSetting("live:boot-21j", false)) return null;
   const c = one("SELECT id FROM courses WHERE slug = 'anglais'");
   if (!c) return null;
@@ -71,7 +76,7 @@ function bootstrap() {
   }
   if (!one("SELECT 1 FROM live_sessions WHERE course_id = ? AND free = 1", c.id))
     run(`INSERT INTO live_sessions(course_id, title, level, starts_on, ends_on, schedule, link, notes, active, places, free) VALUES(?, ?, ?, ?, ?, ?, '', ?, 1, 0, 1)`, c.id,
-      "Club d’anglais du dimanche : session de partage gratuite", "Tous niveaux", "2026-11-29", "2027-06-27",
+      "Club d’anglais du dimanche : session de partage gratuite", "Tous niveaux", "2026-12-06", "2027-06-27",
       "Chaque dimanche : 19 h 00 – 20 h 30",
       "Gratuit et ouvert à tous les inscrits, abonnés ou non : on parle anglais, on joue et on partage ses progrès. Créez simplement un compte gratuit pour entrer dans la classe.");
   setSetting("live:boot-21j", id);
