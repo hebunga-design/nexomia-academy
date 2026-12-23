@@ -8,7 +8,7 @@
 <meta property="og:title" content="NEXOMIA · Formation et numérique à Lubumbashi">
 <meta property="og:description" content="Apprendre, entreprendre et se connecter au monde, depuis Lubumbashi.">
 <meta property="og:url" content="https://nexomia360.com/">
-<meta property="og:image" content="https://nexomia360.com/icon.png">
+<meta property="og:image" content="https://www.nexomia360.com/img/equipe-sadaka.jpg">
 <meta name="theme-color" content="#123A26">
 <link rel="icon" href="/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,8 +27,9 @@
     </a>
     <nav class="nav" aria-label="Navigation principale" id="nav">
       <a href="#academy">Academy</a>
-      <a href="#solidarite" data-i="nav.sol">Solidarité</a>
       <a href="#services" data-i="nav.svc">Services</a>
+      <a href="#realisations" data-i="nav.act">Réalisations</a>
+      <a href="#actualites" data-i="nav.news">Actualités</a>
       <a href="#a-propos" data-i="nav.about">À propos</a>
       <a href="#contact" data-i="nav.contact">Contact</a>
     </nav>
@@ -36,28 +37,32 @@
       <button type="button" data-lang="fr" aria-pressed="true">FR</button>
       <button type="button" data-lang="en" aria-pressed="false">EN</button>
     </div>
+    <a class="btn btn-main give" href="#soutenir" data-i="nav.give">Soutenir</a>
     <button class="menu" type="button" aria-expanded="false" aria-controls="nav" data-i="menu">Menu</button>
   </div>
 </header>
 
 <main id="main">
   <section class="hero" id="top">
-    <div class="wrap hero-grid">
-      <div class="hero-text">
-        <p class="place" data-i="hero.place">Lubumbashi, République démocratique du Congo</p>
-        <h1 data-i="hero.h1">Apprendre, entreprendre et se connecter au monde, depuis le Katanga.</h1>
-        <p class="lead" data-i="hero.lead">NEXOMIA forme les jeunes, accompagne les entreprises et construit des outils numériques pensés pour la RDC : paiement par Mobile Money, connexions modestes, français et anglais.</p>
-        <div class="actions">
-          <a class="btn btn-main" href="https://academy.nexomia360.com" data-i="hero.cta1">Découvrir NEXOMIA Academy</a>
-          <a class="btn btn-line" href="#contact" data-i="hero.cta2">Parler d'un projet</a>
-        </div>
+    <div class="hero-text">
+      <h1 data-i="hero.h1">Apprendre, entreprendre et se connecter au monde, depuis le Katanga.</h1>
+      <p class="lead" data-i="hero.lead">NEXOMIA forme les jeunes, accompagne les entreprises et construit des outils numériques pensés pour la RDC : paiement par Mobile Money, connexions modestes, français et anglais.</p>
+      <div class="actions">
+        <a class="btn btn-light" href="https://academy.nexomia360.com" data-i="hero.cta1">Découvrir NEXOMIA Academy</a>
+        <a class="btn btn-ghost" href="#realisations" data-i="hero.cta3">Voir nos réalisations</a>
       </div>
-      <figure class="stone" aria-hidden="true">
-        <img src="/malachite.svg" alt="" width="600" height="720">
-        <figcaption data-i="hero.stone">Malachite du Katanga</figcaption>
-      </figure>
     </div>
+    <figure class="hero-photo">
+      <img src="/img/equipe-sadaka.jpg" alt="Trois membres de l'équipe NEXOMIA, en polo blanc, devant le portail bleu de l'orphelinat Sadaka" width="1400" height="869">
+      <figcaption data-i="hero.cap">L'équipe NEXOMIA devant l'orphelinat Sadaka</figcaption>
+    </figure>
   </section>
+
+  <nav class="doors" aria-label="Que cherchez-vous ?">
+    <a href="#academy"><b data-i="d.1">Apprendre l'anglais</b><span data-i="d.1t">En ligne, à votre rythme, dès 5 $ par mois</span></a>
+    <a href="#services"><b data-i="d.2">Confier un projet</b><span data-i="d.2t">Sites, applications et formation d'équipes</span></a>
+    <a href="#soutenir"><b data-i="d.3">Soutenir les enfants</b><span data-i="d.3t">Dons, bénévolat et partenariats</span></a>
+  </nav>
 
   <section class="academy" id="academy" aria-labelledby="ac-h">
     <div class="wrap ac-grid">
@@ -76,41 +81,17 @@
         </div>
         <p class="small" data-i="ac.note">La première leçon de chaque cours est gratuite.</p>
       </div>
-      <ol class="path" aria-label="Le parcours d'un apprenant" data-ia="ac.path">
+      <figure class="ac-photo"><img src="/img/academy.jpg" alt="Étudiant en train de lire" width="1000" height="618" loading="lazy"></figure>
+    </div>
+    <div class="wrap"><ol class="path" aria-label="Le parcours d'un apprenant" data-ia="ac.path">
         <li><b data-i="ac.s1">Le test de niveau</b><span data-i="ac.s1t">24 questions pour savoir par où commencer.</span></li>
         <li><b data-i="ac.s2">Une leçon par jour</b><span data-i="ac.s2t">Dialogue audio, grammaire expliquée en français, exercices corrigés, prononciation au micro.</span></li>
         <li><b data-i="ac.s3">L'examen de fin de niveau</b><span data-i="ac.s3t">16 questions, 70 % pour réussir.</span></li>
         <li><b data-i="ac.s4">Le certificat</b><span data-i="ac.s4t">Un PDF à son nom, avec un code de vérification public.</span></li>
-      </ol>
-    </div>
+      </ol></div>
   </section>
 
-  <section class="sol" id="solidarite" aria-labelledby="sol-h">
-    <div class="wrap sol-grid">
-      <div>
-        <h2 id="sol-h" data-i="sol.h">Chaque abonnement soutient un jeune.</h2>
-        <p class="lead" data-i="sol.lead">NEXOMIA travaille avec des jeunes vulnérables de Lubumbashi : orphelins, jeunes sans emploi. Les abonnements à l'Academy financent nos visites de terrain et nos activités avec eux.</p>
-      </div>
-      <ul class="help">
-        <li>
-          <h3 data-i="sol.a">S'abonner</h3>
-          <p data-i="sol.at">Apprendre l'anglais pour soi, et faire avancer l'action en même temps.</p>
-          <a href="https://academy.nexomia360.com/#/inscription" data-i="sol.al">Créer mon compte</a>
-        </li>
-        <li>
-          <h3 data-i="sol.b">Offrir un abonnement</h3>
-          <p data-i="sol.bt">Payer un mois de cours à un jeune qui ne peut pas se l'offrir. Il reçoit un code cadeau.</p>
-          <a href="https://academy.nexomia360.com/#/cadeau" data-i="sol.bl">Offrir un mois</a>
-        </li>
-        <li>
-          <h3 data-i="sol.c">Devenir partenaire</h3>
-          <p data-i="sol.ct">Entreprises, fondations, églises, écoles : parrainez un groupe de jeunes ou accueillez nos activités.</p>
-          <a href="#contact" data-topic="partenariat" data-i="sol.cl">Nous écrire</a>
-        </li>
-      </ul>
-    </div>
-  </section>
-
+  
   <section class="services" id="services" aria-labelledby="svc-h">
     <div class="wrap">
       <h2 id="svc-h" data-i="svc.h">Ce que nous faisons pour les entreprises et les organisations</h2>
@@ -146,12 +127,77 @@
     </div>
   </section>
 
+  <section class="real" id="realisations" aria-labelledby="re-h">
+    <div class="wrap">
+      <div class="head"><h2 id="re-h" data-i="re.h">Nos descentes auprès des enfants</h2>
+      <p class="lead" data-i="re.lead">Nous allons à la rencontre des enfants dans les orphelinats et les maisons d'accueil du Haut-Katanga, pour les soutenir et leur offrir un moment de joie.</p></div>
+      <article class="story">
+        <div class="shots">
+          <img src="/img/portail-sadaka.jpg" alt="Quatre membres de l'équipe NEXOMIA devant le portail de l'orphelinat Sadaka" width="1000" height="733" loading="lazy">
+          <img src="/img/repas-sadaka.jpg" alt="Des bénévoles derrière les marmites et les barquettes du repas" width="1100" height="658" loading="lazy">
+        </div>
+        <div class="txt">
+          <p class="when" data-i="re.a0">Première descente</p>
+          <h3 data-i="re.a">Orphelinat Sadaka</h3>
+          <p data-i="re.at">Pour sa première descente, l'équipe a préparé et partagé un repas avec les enfants, en polo NEXOMIA et avec beaucoup de bonne humeur.</p>
+          <ul class="plain"><li data-i="re.al0">Repas préparé par les bénévoles</li><li data-i="re.al1">Temps d'échange et photo de groupe avec les enfants</li></ul>
+        </div>
+      </article>
+      <article class="story flip">
+        <div class="shots one"><img src="/img/kipushi.svg" alt="Illustration : des enfants se tiennent la main" width="532" height="320" loading="lazy"></div>
+        <div class="txt">
+          <p class="when" data-i="re.b0">Deuxième descente, samedi 19 décembre 2026</p>
+          <h3 data-i="re.b">Maison Gallery, Kipushi</h3>
+          <p data-i="re.bt">Une journée de fin d'année avec les enfants de la maison d'accueil. Au programme :</p>
+          <ul class="plain"><li data-i="re.bl0">Jeux et animations</li><li data-i="re.bl1">Repas partagé</li><li data-i="re.bl2">Remise des dons : vivres, habits, savon, cahiers et jouets</li></ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="sol" id="soutenir" aria-labelledby="sol-h">
+    <div class="wrap">
+      <div class="sol-top">
+        <h2 id="sol-h" data-i="so.h">Aidez-nous à préparer la prochaine descente</h2>
+        <div>
+          <p class="lead" data-i="so.lead">Les membres de NEXOMIA financent déjà une partie de ces journées. Votre appui permet d'en faire davantage, et nous adressons à nos soutiens un compte rendu illustré de la journée.</p>
+          <div class="actions"><a class="btn btn-light" href="https://wa.me/243971911255" target="_blank" rel="noopener"><span data-i="so.wa">Écrire sur WhatsApp</span></a><span class="tel">+243 971 911 255</span></div>
+        </div>
+      </div>
+      <ul class="help">
+        <li><h3 data-i="so.a">Faire un don</h3><p data-i="so.at">Argent, vivres, habits, chaussures, savon, fournitures scolaires ou jouets.</p><a href="#contact" data-topic="partenariat"><span data-i="so.al">Proposer un don</span></a></li>
+        <li><h3 data-i="so.b">Donner de son temps</h3><p data-i="so.bt">Jeux, repas, distribution, transport : rejoignez les bénévoles.</p><a href="#contact" data-topic="partenariat"><span data-i="so.bl">Devenir bénévole</span></a></li>
+        <li><h3 data-i="sol.b">Offrir un abonnement</h3><p data-i="sol.bt">Payer un mois de cours à un jeune qui ne peut pas se l'offrir. Il reçoit un code cadeau.</p><a href="https://academy.nexomia360.com/#/cadeau" data-i="sol.bl">Offrir un mois</a></li>
+        <li><h3 data-i="sol.c">Devenir partenaire</h3><p data-i="sol.ct">Entreprises, fondations, églises, écoles : parrainez un groupe de jeunes ou accueillez nos activités.</p><a href="#contact" data-topic="partenariat" data-i="sol.cl">Nous écrire</a></li>
+      </ul>
+      <p class="sub" data-i="so.sub">Les abonnements à NEXOMIA Academy financent aussi nos visites de terrain.</p>
+    </div>
+  </section>
+
+  <section class="news" id="actualites" aria-labelledby="ne-h">
+    <div class="wrap">
+      <h2 id="ne-h" data-i="ne.h">Actualités</h2>
+      <ol>
+        <li><a href="#realisations"><time datetime="2026-12-19"><span data-i="ne.0d">19 décembre 2026</span></time><span><b data-i="ne.0">Descente à la Maison Gallery de Kipushi</b><span data-i="ne.0t">Jeux, repas partagé et remise des dons pour la fin d'année.</span></span></a></li>
+        <li><a href="https://chat.whatsapp.com/KFtn2egAlXOKqKG027KP2f"><time datetime="2026-12-06"><span data-i="ne.1d">6 décembre 2026</span></time><span><b data-i="ne.1">Le club d'anglais ouvre ses portes</b><span data-i="ne.1t">Un rendez-vous en ligne chaque dimanche pour pratiquer l'oral.</span></span></a></li>
+        <li><a href="https://academy.nexomia360.com"><time datetime="2026-11-21"><span data-i="ne.2d">21 novembre 2026</span></time><span><b data-i="ne.2">13 nouvelles leçons d'anglais</b><span data-i="ne.2t">NEXOMIA Academy compte désormais 109 leçons, du niveau A1 à l'anglais professionnel.</span></span></a></li>
+      </ol>
+    </div>
+  </section>
+
   <section class="about" id="a-propos" aria-labelledby="ab-h">
     <div class="wrap ab-grid">
       <h2 id="ab-h" data-i="ab.h">À propos</h2>
       <div>
         <p class="lead" data-i="ab.p1">NEXOMIA SARL est une entreprise congolaise basée à Lubumbashi, fondée par Héritier Ebunga Muloko.</p>
         <p data-i="ab.p2">Nous croyons que la langue et le numérique ouvrent des portes : un premier emploi, un client à l'étranger, une bourse d'études. Notre travail consiste à rendre ces outils accessibles, en prix, en langue et en usage, à ceux qui en ont le plus besoin.</p>
+        <h3 class="cyh" data-i="ab.cy">Notre façon de travailler</h3>
+        <ol class="cycle">
+          <li><b data-i="cy.1">Former</b><span data-i="cy.1t">des jeunes motivés, techniquement et humainement</span></li>
+          <li><b data-i="cy.2">Produire</b><span data-i="cy.2t">dans des activités économiques réelles</span></li>
+          <li><b data-i="cy.3">Autonomiser</b><span data-i="cy.3t">jusqu'à ce qu'ils créent leur propre unité</span></li>
+          <li><b data-i="cy.4">Répliquer</b><span data-i="cy.4t">en formant à leur tour d'autres jeunes</span></li>
+        </ol>
       </div>
     </div>
   </section>
@@ -164,6 +210,7 @@
         <address>
           <a href="mailto:headoffice@nexomia360.com">headoffice@nexomia360.com</a>
           <a href="tel:+243970842007">+243 970 842 007</a>
+          <a href="tel:+243971911255">+243 971 911 255</a>
           <a href="https://chat.whatsapp.com/KFtn2egAlXOKqKG027KP2f" target="_blank" rel="noopener">Groupe WhatsApp de la formation</a>
           <span>Lubumbashi, Haut-Katanga, RDC</span>
         </address>
@@ -179,7 +226,7 @@
             <select name="topic">
               <option value="devis" data-i="ct.o1">Site, application ou devis</option>
               <option value="formation" data-i="ct.o2">Formation pour une équipe</option>
-              <option value="partenariat" data-i="ct.o3">Partenariat solidaire</option>
+              <option value="partenariat" data-i="ct.o3">Don, bénévolat ou partenariat</option>
               <option value="academy" data-i="ct.o4">Question sur l'Academy</option>
               <option value="autre" data-i="ct.o5">Autre</option>
             </select>
