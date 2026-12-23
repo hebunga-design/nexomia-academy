@@ -205,3 +205,8 @@ form .btn{justify-self:start}
 .foot b{color:var(--ink)}
 .foot a{text-underline-offset:3px}
 .hero .btn{padding:0 18px}.hero .lead{font-size:18px}
+
+.trio{grid-template-rows:1fr 1fr}
+.trio img{height:clamp(150px,18vw,245px)}
+.trio img:first-child{grid-row:1/3;height:100%}
+@media (max-width:480px){.trio{grid-template-rows:none}.trio img,.trio img:first-child{grid-row:auto;height:auto}}
