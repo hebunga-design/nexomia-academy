@@ -1,20 +1,20 @@
-/* NEXOMIA — site vitrine. Motif unique : la malachite du Katanga (héros, bandeau solidarité). Le reste reste sobre. */
+/* NEXOMIA — site vitrine. Couleurs chaudes de NEXOMIA Volunteers : orange, jaune soleil, brun. Le vert du logo reste pour l'Academy. */
 :root{
-  --bg:#F2F5F0; --paper:#FFFFFF; --ink:#14222C; --muted:#4F5E66; --line:#D2DDD0;
-  --deep:#123A26; --green:#2F7D32; --green-ink:#FFFFFF; --sage:#8DBA8F; --pale:#DCE9DA;
-  --on-deep:#EAF3E8; --on-deep-muted:#B9D2BB;
+  --bg:#FFF9F2; --paper:#FFFFFF; --ink:#3B1F14; --muted:#6B4E40; --line:#F1DDCB;
+  --deep:#3B1F14; --green:#B3420E; --green-ink:#3B1F14; --sage:#FFB27A; --pale:#FFEBD9;
+  --on-deep:#FFF4E8; --on-deep-muted:#F2D3BC;
   --f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
   --f-body:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#0D1A14; --paper:#13241B; --ink:#E6EFE6; --muted:#A3B6A8; --line:#274032;
-  --deep:#0A2417; --green:#5DB063; --green-ink:#0A1A0F; --sage:#7FAE82; --pale:#1E3A2A;
-  --on-deep:#E6F1E4; --on-deep-muted:#A9C6AC; color-scheme:dark }}
+  --bg:#22130C; --paper:#2C1A11; --ink:#FFEFE2; --muted:#DDBBA5; --line:#4A2F21;
+  --deep:#170B06; --green:#FFA366; --green-ink:#3B1F14; --sage:#C9703A; --pale:#3A2216;
+  --on-deep:#FFF4E8; --on-deep-muted:#F2D3BC; color-scheme:dark }}
 :root[data-theme="dark"]{
-  --bg:#0D1A14; --paper:#13241B; --ink:#E6EFE6; --muted:#A3B6A8; --line:#274032;
-  --deep:#0A2417; --green:#5DB063; --green-ink:#0A1A0F; --sage:#7FAE82; --pale:#1E3A2A;
-  --on-deep:#E6F1E4; --on-deep-muted:#A9C6AC; color-scheme:dark }
+  --bg:#22130C; --paper:#2C1A11; --ink:#FFEFE2; --muted:#DDBBA5; --line:#4A2F21;
+  --deep:#170B06; --green:#FFA366; --green-ink:#3B1F14; --sage:#C9703A; --pale:#3A2216;
+  --on-deep:#FFF4E8; --on-deep-muted:#F2D3BC; color-scheme:dark }
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -54,38 +54,26 @@ a{color:inherit}
 /* boutons */
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;font-size:16px;cursor:pointer;font-family:inherit}
-.btn-main{background:var(--green);color:var(--green-ink)}
+.btn-main{background:#FF8A3D;color:var(--green-ink)}
 .btn-main:hover{filter:brightness(1.08)}
 .btn-line{border-color:var(--ink);color:var(--ink);background:transparent}
 .btn-line:hover{background:var(--ink);color:var(--bg)}
 
-/* héros : la photo de l'équipe, sur le vert profond */
+/* héros : orange chaleureux, photo d'équipe et repas partagé */
+.btn{gap:8px}.h{flex:none}
 .give{min-height:40px;padding:0 18px;font-size:15px}
-.btn-light{background:#F3C65B;color:#14222C}
-.btn-light:hover{background:#FFD978}
-.btn-ghost{border-color:#EAF3E8;color:#EAF3E8}
-.btn-ghost:hover{background:#EAF3E8;color:#123A26}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);background:var(--deep);color:var(--on-deep)}
-.hero-text{padding:clamp(28px,3vw,64px) clamp(24px,4vw,60px) clamp(28px,3vw,64px) max(24px,calc((100vw - 1160px)/2 + 24px));align-self:center}
-.hero h1{font-size:clamp(32px,3vw,46px);font-weight:800;letter-spacing:-.025em;margin-bottom:20px}
-.hero .lead{color:var(--on-deep-muted)}
-.hero-photo{position:relative;min-height:clamp(300px,40vw,640px)}
-.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:36% 20%}
-.hero-photo figcaption{position:absolute;left:0;bottom:0;background:var(--deep);color:var(--on-deep);font-size:14px;padding:8px 16px}
-.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--paper);border-bottom:1px solid var(--line);padding-inline:max(0px,calc((100vw - 1160px)/2))}
-.doors a{padding:24px;text-decoration:none;display:grid;gap:2px;border-left:1px solid var(--line)}
-.doors a:first-child{border-left:0}
-.doors a:hover{background:var(--pale)}
-.doors b{font-family:var(--f-display);font-size:22px;color:var(--green)}
-.doors span{color:var(--muted)}
-@media (max-width:860px){
-  .give{display:none}
-  .hero{grid-template-columns:1fr}
-  .hero-photo{order:-1;min-height:0;aspect-ratio:4/3}
-  .hero-text{padding:28px 16px 40px}
-  .doors{grid-template-columns:1fr}
-  .doors a{border-left:0;border-top:1px solid var(--line);padding:16px}
-}
+.btn-deep{background:#3B1F14;color:#FFF4E8}
+.btn-deep:hover{background:#5A3222}
+.hero{background:#FF8A3D;color:#3B1F14;overflow:hidden}
+.hero-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,4vw,60px);align-items:center;padding-block:clamp(32px,4.5vw,64px) clamp(44px,6vw,84px)}
+.hero h1{font-size:clamp(36px,4.5vw,62px);font-weight:800;letter-spacing:-.025em;margin-bottom:18px}
+.hero .lead{color:#3B1F14}
+.hero .btn-line{border-color:#3B1F14;color:#3B1F14}
+.hero .btn-line:hover{background:#3B1F14;color:#FFF4E8}
+.hero-photo{position:relative;padding-bottom:36px}
+.hero-photo .big{display:block;width:100%;height:auto;aspect-ratio:1.42;object-fit:cover;object-position:36% 20%;border-radius:32px 32px 32px 140px}
+.hero-photo .round{position:absolute;right:-8px;bottom:0;width:34%;height:auto;aspect-ratio:1;object-fit:cover;object-position:42% 40%;border-radius:50%;border:8px solid #FF8A3D}
+@media (max-width:860px){.give{display:none}.hero-in{grid-template-columns:1fr;padding-block:16px 40px}.hero-photo{order:-1}.hero-photo .big{border-radius:24px 24px 24px 90px}}
 
 /* academy */
 .academy{padding:clamp(56px,8vw,104px) 0}
@@ -125,21 +113,37 @@ a{color:inherit}
 @media (max-width:860px){.head,.story,.flip{grid-template-columns:1fr}.flip .shots{order:0}}
 @media (max-width:480px){.shots{grid-template-columns:1fr}.shots img{height:auto;aspect-ratio:3/2}}
 
-/* soutenir : bandeau malachite */
-.sol{background:linear-gradient(rgba(12,40,26,.9),rgba(12,40,26,.94)),url(/malachite.svg) center/900px;color:#EAF3E8;padding:clamp(56px,8vw,104px) 0}
+/* soutenir : jaune soleil */
+.sol{background:#FFD166;color:#3B1F14;padding:clamp(56px,8vw,104px) 0}
 .sol-top{display:grid;grid-template-columns:1fr 1fr;gap:20px clamp(32px,5vw,72px)}
 .sol h2{font-size:clamp(32px,4.4vw,54px)}
-.sol .lead{color:#CFE2CF}
+.sol .lead,.help p{color:#4F3021}
 .sol .actions{align-items:center;margin-top:22px}
 .tel{font-weight:700;font-size:19px}
-.help{list-style:none;padding:0;margin-top:clamp(36px,5vw,60px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
-.help li{border-top:1px solid rgba(234,243,232,.4);padding-top:18px;display:flex;flex-direction:column;gap:8px}
+.help{list-style:none;padding:0;margin-top:clamp(36px,5vw,60px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.help li{background:#FFF9F2;border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:8px}
 .help h3{font-size:22px}
-.help p{color:#CFE2CF;flex:1}
-.help a{font-weight:700;color:#F3C65B;text-underline-offset:4px;padding:8px 0}
-.sub{margin-top:28px;color:#CFE2CF}
+.help p{flex:1}
+.help a{font-weight:700;color:#A63A0A;text-underline-offset:4px;padding:8px 0}
 @media (max-width:860px){.sol-top{grid-template-columns:1fr}.help{grid-template-columns:1fr 1fr}}
-@media (max-width:480px){.help{grid-template-columns:1fr}}
+@media (max-width:560px){.help{grid-template-columns:1fr}}
+
+/* apprendre, c'est aider */
+.chain{background:var(--deep);color:#FFF4E8;padding:clamp(48px,7vw,88px) 0}
+.chain h2{font-size:clamp(32px,4.2vw,52px)}
+.chain ol{list-style:none;padding:0;margin-top:clamp(24px,4vw,44px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.chain li{display:grid;gap:6px;align-content:start;color:#F2D3BC}
+.chain li::before{content:"";height:10px;border-radius:9px;background:#FFD166;margin-bottom:10px}
+.chain li:nth-child(2)::before{background:#FF8A3D}
+.chain li:nth-child(3)::before{background:#F2738A}
+.chain b{font-family:var(--f-display);font-size:24px;line-height:1.15;color:#FFF4E8}
+@media (max-width:720px){.chain ol{grid-template-columns:1fr}}
+
+/* l'Academy garde le vert du logo */
+.academy{--green:#2F7D32}
+.academy .btn-main{background:#2F7D32;color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .academy{--green:#7CCB80}}
+:root[data-theme="dark"] .academy{--green:#7CCB80}
 
 /* actualités */
 .news{padding:clamp(56px,8vw,96px) 0}
@@ -204,7 +208,6 @@ form .btn{justify-self:start}
 .foot-grid{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
 .foot b{color:var(--ink)}
 .foot a{text-underline-offset:3px}
-.hero .btn{padding:0 18px}.hero .lead{font-size:18px}
 
 .trio{grid-template-rows:1fr 1fr}
 .trio img{height:clamp(150px,18vw,245px)}
